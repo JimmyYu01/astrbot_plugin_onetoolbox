@@ -1,0 +1,8 @@
+{
+  "llm_tool": {
+    "description": "LLM 工具",
+    "type": "object",
+    "items": {
+    }
+  }
+}
